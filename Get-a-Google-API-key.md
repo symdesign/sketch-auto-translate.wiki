@@ -20,3 +20,6 @@ Go to `API & Services > Credentials` again and click the button `Create credenti
 
 Copy your API Key, go back to Sketch and select `Plugins > Translate > Set Google API Key...` in the menu. After that you get prompted to paste your key.
   
+
+## 5. Keep track of your usage
+After one year of free usage, you will be charged by Google per translated character. [Here is how you can avoid this.](https://github.com/symdesign/sketch-auto-translate/wiki/Use-without-API-Key)
