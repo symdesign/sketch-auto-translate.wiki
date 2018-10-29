@@ -1,6 +1,4 @@
-To create a Google Translate API Key you need a paid account on Google Cloud (requires credit card). Luckily, Google offers a Free Trial where it gives you away $300 in credits. 
-
-This means, as long as you don't exceed that amount you won't have to pay anything. [Check out their pricing](https://cloud.google.com/translate/pricing) to find out how many Language Detections and Translations this is.
+To create a Google Translate API Key you need a paid account (Credit Card required). There is also a Free Trial of $300 in credits which means, as long as you don't exceed that amount you won't have to pay anything. [Check out their pricing](https://cloud.google.com/translate/pricing) to find out how many Language Detections and Translations this is.
 
 
 ## 1. Create a new Project
