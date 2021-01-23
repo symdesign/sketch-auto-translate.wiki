@@ -9,9 +9,9 @@ Use Sketch Auto Translate without the hustle of setting up an API key. With a fl
 
 ---
  
-|[Single User](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=39WEAZNWYG37S)|[5 Users](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=WCUMWJJHLLJ3C)|[10 Users](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ESE5ZGBXAN8EL)|
+|Single User|5 Users|10 Users|
 |------|------|-------|
-|€ 4.99|€ 9.99|€ 14.99|
+|No longer available.|No longer available.|No longer available.|
 
 ---
 
